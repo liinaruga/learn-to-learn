@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smarter not harder</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="learn.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🧠 Smarter not harder</div>
+
+    <nav>
+        <a href="#learn">Learn</a>
+        <a href="#techniques">Techniques</a>
+        <a href="#tools">Tools</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+
+<div class="hero">
+    <h1>Smarter not harder</h1>
+    <h2>Master the skill of learning.</h2>
+
+    <p>
+        Learn smarter. Remember longer.
+        Understand deeper.
+    </p>
+
+    <button onclick="document.getElementById('learn').scrollIntoView({behavior:'smooth'})">
+        Start Learning →
+    </button>
+</div>
+
+
+
+<section id="learn">
+    <h2 class="section-title">How Learning Works</h2>
+    <p class="section-subtitle">
+        Understand how your brain processes and remembers information.
+    </p>
+
+    <div class="cards">
+        <a href="memory.html" class="card">
+            <div class="icon">🧠</div>
+            <h3>Memory</h3>
+            <p>
+                Learn how information is encoded,
+                stored and retrieved.
+            </p>
+        </a>
+
+        <a href="attention.html" class="card">
+            <div class="icon">🎯</div>
+            <h3>Attention</h3>
+            <p>
+                Discover how focus helps you
+                understand new information.
+            </p>
+        </a>
+        <a href="understanding.html" class="card">
+            <div class="icon">💡</div>
+            <h3>Understanding</h3>
+            <p>
+                Connect new ideas with
+                knowledge you already have.
+            </p>
+        </a>
+
+        <div class="card">
+            <div class="icon">🔄</div>
+            <h3>Practice</h3>
+            <p>
+                Strengthen your knowledge
+                through regular practice.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- TECHNIQUES -->
+
+<section id="techniques">
+    <h2 class="section-title">Effective Learning Techniques</h2>
+    <p class="section-subtitle">
+        Discover methods supported by learning research.
+    </p>
+
+    <div class="cards">
+        <a href="recall.html" class="card">
+            <div class="icon">📝</div>
+            <h3>Active Recall</h3>
+            <p>
+                Instead of rereading your notes,
+                close your book and try to
+                remember the information.
+            </p>
+        </a>
+
+        <a href="repetition.html" class="card">
+            <div class="icon">📅</div>
+            <h3>Spaced Repetition</h3>
+            <p>
+                Review information over
+                increasing intervals instead
+                of studying everything at once.
+            </p>
+        </a>
+
+        <div class="card">
+            <div class="icon">🎓</div>
+            <h3>Feynman Technique</h3>
+            <p>
+                Explain a difficult concept
+                using simple words, as if <br>
+                teaching a child.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🔀</div>
+            <h3>Interleaving</h3>
+            <p>
+                Mix different but related
+                subjects during practice
+                to improve flexible thinking.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- INTERACTIVE TOOLS -->
+
+<section id="tools" class="tool">
+    <h2 class="section-title">Try It Yourself!</h2>
+    <p class="section-subtitle">
+        Put your learning skills into practice.
+    </p>
+
+    <div class="tool-box">
+        <h3>🧠 Memory Challenge</h3>
+        <p>Remember this sequence:</p>
+
+        <h2 id="sequence">🍎 ⭐ 🌙 🚀</h2>
+
+        <button onclick="startMemory()">Start Challenge</button>
+
+        <div id="memoryQuestion" class="hidden">
+            <p>Which sequence did you see?</p>
+
+            <input id="memoryAnswer"
+                placeholder="Type the four symbols">
+
+            <button onclick="checkMemory()">Check Answer</button>
+        </div>
+
+        <p class="result" id="memoryResult"></p>
+    </div>
+
+    <div class="tool-box">
+        <h3>📅 Study Planner</h3>
+        <p>What would you like to learn today?</p>
+
+        <input id="studyInput"
+            placeholder="Example: Biology">
+
+        <button onclick="addStudy()">Add to my plan</button>
+
+        <ul id="studyList"></ul>
+    </div>
+
+    <div class="tool-box">
+        <h3>💡 Quick Knowledge Check</h3>
+        <p>
+            Which technique involves testing
+            yourself instead of rereading?
+        </p>
+
+        <button onclick="quizAnswer('wrong')">
+            Spaced Repetition
+        </button>
+
+        <button onclick="quizAnswer('correct')">
+            Active Recall
+        </button>
+
+        <p class="result" id="quizResult"></p>
+    </div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+    <h2 class="section-title">Why Learn to Learn?</h2>
+
+    <p>
+        Learning is one of the most important skills
+        we can develop. But effective learning is not
+        just about spending more time studying.
+        It is about understanding how learning works
+        and choosing strategies that help us remember,
+        understand and apply knowledge.
+        <br><br>
+        Our goal is to help everyone become a more
+        independent and effective learner.
+    </p>
+</section>
+
+<footer>
+    <h2>🧠 Learn to Learn</h2>
+    <p>Learn smarter. Grow further.</p>
+    <p>© 2026 Learn to Learn</p>
+</footer>
+
+<script>
